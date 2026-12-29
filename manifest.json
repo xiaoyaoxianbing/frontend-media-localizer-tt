@@ -1,0 +1,10 @@
+{
+  "name": "frontend-media-localizer",
+  "display_name": "前端卡资源本地化（TauriTavern 适配版）",
+  "description": "检测并本地化前端卡中的在线图片、音频和视频资源。TauriTavern 下使用内置原生后端，SillyTavern 下仍走 plugins/ 服务端后端。",
+  "author": "frontend-media-localizer",
+  "version": "1.7.1-tt.1",
+  "loading_order": 0,
+  "js": "index.js",
+  "css": "style.css"
+}
